@@ -65,7 +65,7 @@ class AuthTest {
         login(getRandomLogin(), user.getPassword());
         assertError("Ошибка! Неверно указан логин или пароль");
     }
-
+ 
     @Test
     @DisplayName("Ошибка при неверном пароле")
     void shouldGetErrorIfWrongPassword() {
